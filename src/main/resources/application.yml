@@ -1,0 +1,19 @@
+# application.yml (default -> prod)
+spring:
+  profiles:
+    default: prod
+
+# application-dev.yml
+#server:
+  #port: 8080
+
+# application-test.yml
+server:
+  port: 8081
+
+# application-prod.yml
+springdoc:
+  api-docs.enabled: false
+  swagger-ui.enabled: false
+management:
+  endpoints.web.exposure.include: "health,info"
